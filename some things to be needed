@@ -1,0 +1,61 @@
+AUTH0_DOMAIN = "dev-pw8bhgg52aof0rca.us.auth0.com"
+CONNECTION = "default"  # Your database connection name
+CLIENT_ID = "AXuKohnhdQou2rlsNKLjbDGOJ8mgWGlg"
+# User email to reset password for
+USER_EMAIL = "akdas.tech@gmail.com"
+
+
+
+------------------------------ This is (real) auth0key configurations  -----------------------------------------------
+AUTH0_DOMAIN = "dev-g3lkwized2s4pf77.us.auth0.com"
+CLIENT_ID = "sXar3FGaHLFzykMn7iOc519VXpYpXK2E"
+CLIENT_SECRET = "0wkYfJjGJCVCda_JNL4zImW-x_ESwJbWdx9BQQfJU65T0R7CGzGKMLvESY7YKZOf"  # Get from Auth0 Dashboard
+API_AUDIENCE = "https://django-api.local"
+
+# User credentials (user you created in Auth0)
+USERNAME = "anna.schmidt@email.de"  # Replace with your test user email
+PASSWORD = "anna@123"  # Replace with your test user password
+
+
+------------------------------- auth0key (real) ends--------------------------------------------------------------------
+
+--------------------------------password_rest (real) -------------------------------------------------------------------
+
+AUTH0_DOMAIN = "dev-pw8bhgg52aof0rca.us.auth0.com"
+CLIENT_ID = "AXuKohnhdQou2rlsNKLjbDGOJ8mgWGlg"
+CONNECTION = "Username-Password-Authentication"
+USER_EMAIL = "akdas.tech@gmail.com"
+--------------------------------password_reset ends --------------------------------------------------------------------
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+--------------------------
+what i fixed
+Domain: dev-pw8bhgg52aof0rca.us.auth0.com
+Username: akdas.tech@gmail.com
+
+❌ Error: 403
+{
+  "error": "access_denied",
+  "error_description": "Unauthorized"
+}
+
+💡 Troubleshooting:
+- Enable 'Password' grant type in Auth0 Application settings
+- Go to Applications → Your App → Settings → Advanced → Grant Types
+
+❌ Failed to get token. Please check the error messages above.
